@@ -151,7 +151,7 @@ class OpenAIProvider:
         # (agent mode) until reasoning is off. "none" turns it off. Older
         # models (gpt-4o-mini) and gpt-6-astra reject "none", so a MODEL
         # override only gets it where it's accepted.
-        if self.model.startswith("gpt-5.") or self.model in ("gpt-6-luna", "gpt-6-sol"):
+        if self.model.startswith("gpt-5.") or self.model in ("gpt-6-luna", "gpt-6-sol", "gpt-6.1-terra"):
             return {"reasoning_effort": "none"}
         return {}
 
